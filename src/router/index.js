@@ -3,6 +3,7 @@ import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
 import ContactView from '../views/ContactView.vue'
 import ClientesView from '../views/ClientesView.vue'
+import HabitacionesView from '../views/HabitacionesView.vue'
 
 const routes = [
   {
@@ -24,6 +25,11 @@ const routes = [
     path: '/clientes',
     name: 'clientes',
     component: ClientesView
+  },
+  {
+    path: '/habitaciones',
+    name: 'habitaciones',
+    component: HabitacionesView
   },
   // {
   //   path: '/about',

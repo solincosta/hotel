@@ -4,6 +4,7 @@
     <h4 class="letter">{{ name }}</h4>
     <h5 class="letter">Edad: {{ year }}</h5>
     <span class="span mayor" v-if="year >= 18">Adulto</span>
+    <!-- <span class="span mayor" v-else-if="year < 25">Adulto</span> -->
     <span class="span menor" v-else>Menor</span>
   </div>
 </template>
